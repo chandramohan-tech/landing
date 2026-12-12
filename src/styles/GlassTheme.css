@@ -268,22 +268,44 @@
 }
 
 .green-hour-app .projects-filter-btn--active {
+  border: 1px solid #F5B700;
   border-radius: var(--pill-radius);
-  background-color: var(--theme-action);
-  color: var(--theme-action-text);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  background-color: #F5B700;
+  color: #1F2A37;
+  box-shadow: none;
+}
+
+.green-hour-app .projects-filter-btn--active:hover {
+  border-color: #FFC926;
+  background-color: #FFC926;
+  color: #1F2A37;
+  box-shadow: none;
+}
+
+.green-hour-app .projects-filter-btn:focus-visible {
+  outline: 2px solid var(--theme-focus);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 1px var(--theme-focus-contrast);
 }
 
 .green-hour-app .projects-filter-btn:not(.projects-filter-btn--active) {
   border: 1px solid var(--glass-border);
   border-radius: var(--pill-radius);
   background-color: var(--glass-inner-fill);
-  color: var(--theme-filter-text);
+  color: #064E3B;
+}
+
+[data-theme="dark"] .green-hour-app .projects-filter-btn:not(.projects-filter-btn--active) {
+  color: #E3F4EA;
 }
 
 .green-hour-app .projects-filter-btn:not(.projects-filter-btn--active):hover {
   background-color: var(--theme-hover-surface);
-  color: var(--theme-heading);
+  color: #064E3B;
+}
+
+[data-theme="dark"] .green-hour-app .projects-filter-btn:not(.projects-filter-btn--active):hover {
+  color: #E3F4EA;
 }
 
 .green-hour-app .solutions-kicker,
@@ -292,6 +314,14 @@
   background-color: var(--theme-pill-bg);
   border-color: var(--theme-pill-border);
   color: var(--theme-pill-text);
+}
+
+.green-hour-app .projects-section .solutions-kicker {
+  color: #064E3B;
+}
+
+[data-theme="dark"] .green-hour-app .projects-section .solutions-kicker {
+  color: #E3F4EA;
 }
 
 .green-hour-app .navbar__logo-mark,
